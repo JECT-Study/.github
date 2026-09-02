@@ -41,9 +41,9 @@
 | :---------------: |:-------------------: |:-------------------: | :-------------------: |
 | 대표 [@왕효준](https://github.com/gywns0417) | 운영 [@김경욱](https://brunch.co.kr/@kimwayne)| 운영 [@박성령](https://github.com/sungryeong) | 운영 @정서연 |
 
-| <img width="150" height="150" alt="백자영" src="https://github.com/user-attachments/assets/d4e2b930-3f7a-4559-aabd-9fc22ab9ae4f" /> | <img width="150" height="150" alt="방지현" src="https://github.com/user-attachments/assets/4725c820-c4a9-4370-9160-1e34a8740c72" /> | <img src="https://avatars.githubusercontent.com/u/52899088?v=4" width=150px alt="강석준"/> | <img src="https://avatars.githubusercontent.com/u/193207778?v=4" width=150px alt="허정원"/> |
-| :---: | :---: | :---: | :---: |
-| 대외협력 [@백자영](https://www.linkedin.com/in/jayeong-baek-2a4569398/) | 대외협력 [@방지현](https://www.linkedin.com/in/jeehyun-bang-519027291/) | 인프라 [@강석준](https://github.com/KSJ27) | 인프라 [@허정원](https://github.com/weonyee) |
+| <img width="150" height="150" alt="백자영" src="https://github.com/user-attachments/assets/d4e2b930-3f7a-4559-aabd-9fc22ab9ae4f" /> | <img src="https://avatars.githubusercontent.com/u/52899088?v=4" width=150px alt="강석준"/> | <img src="https://avatars.githubusercontent.com/u/193207778?v=4" width=150px alt="허정원"/> |
+| :---: | :---: | :---: |
+대외협력 [@백자영](https://www.linkedin.com/in/jayeong-baek-2a4569398/) | 인프라 [@강석준](https://github.com/KSJ27) | 인프라 [@허정원](https://github.com/weonyee) |
 
 |  <img src="https://github.com/user-attachments/assets/712ffcc7-8b9e-432f-a724-c6bab2f85302" width=150px alt="김동영"/> | <img width="150" height="150" src="https://github.com/user-attachments/assets/926e097d-c772-415b-afbc-51300ace79a9" alt="홍가민"/> |
 | :---: | :---: |
