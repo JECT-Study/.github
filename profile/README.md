@@ -94,11 +94,11 @@
 
 | <img src="https://github.com/user-attachments/assets/4f3b6daa-9f3f-40ae-81b8-0bc5ba259abc" width="150" height="150" /> | <img src="https://wsrv.nl/?url=https%3A%2F%2Fd1u7hs6wgkqqp8.cloudfront.net%2Fgithub-profile%2F5%EA%B8%B0_PM_%EA%B9%80%EC%98%88%EC%9B%90.jpg" width="150" height="150" /> | <img src="https://wsrv.nl/?url=https%3A%2F%2Fd1u7hs6wgkqqp8.cloudfront.net%2Fgithub-profile%2F5%EA%B8%B0_PM_%EC%9E%84%EC%84%A0%EC%9A%B0.jpg" width="150" height="150" /> | <img src="https://wsrv.nl/?url=https%3A%2F%2Fd1u7hs6wgkqqp8.cloudfront.net%2Fgithub-profile%2F5%EA%B8%B0_PM_%EC%A1%B0%ED%95%98%EC%9D%80.png" width="150" height="150" /> | <img src="https://wsrv.nl/?url=https%3A%2F%2Fd1u7hs6wgkqqp8.cloudfront.net%2Fgithub-profile%2F5%EA%B8%B0_PM_%EB%85%B8%EC%84%9C%ED%98%84.jpg" width="150" height="150" /> |
 | :-------------------: | :-------------------: | :-------------------: | :-------------------: | :-------------------: |
-| PM @곽지선 | PM @김예원 | PM @임선우 | PM @조하은 | PM @노서현 |
+| PM @곽지선 | PM @김예원 | PM @임선우 | PM [@조하은](https://github.com/HawaaiiCho) | PM [@노서현](https://github.com/Seohyun-Roh) |
 
-| <img src="https://wsrv.nl/?url=https%3A%2F%2Fd1u7hs6wgkqqp8.cloudfront.net%2Fgithub-profile%2F5%EA%B8%B0_PM_%EC%9E%84%ED%95%B4%EC%9D%B8.png" width="150" height="150" /> | <img src="https://wsrv.nl/?url=https%3A%2F%2Fd1u7hs6wgkqqp8.cloudfront.net%2Fgithub-profile%2F5%EA%B8%B0_PM_%EC%96%91%EC%88%98%EB%AF%BC.jpg" width="150" height="150" /> | <img src="https://wsrv.nl/?url=https%3A%2F%2Fd1u7hs6wgkqqp8.cloudfront.net%2Fgithub-profile%2F5%EA%B8%B0_PM_%EC%9C%A0%ED%98%9C%EB%AF%BC.jpg" width="150" height="150" /> | <img src="https://github.com/user-attachments/assets/4f3b6daa-9f3f-40ae-81b8-0bc5ba259abc" width="150" height="150" /> | <img src="https://wsrv.nl/?url=https%3A%2F%2Fd1u7hs6wgkqqp8.cloudfront.net%2Fgithub-profile%2F5%EA%B8%B0_PM_%EB%B0%95%EC%B0%AC%EA%B7%9C.jpg" width="150" height="150" /> |
+| <img src="https://wsrv.nl/?url=https%3A%2F%2Fd1u7hs6wgkqqp8.cloudfront.net%2Fgithub-profile%2F5%EA%B8%B0_PM_%EC%9E%84%ED%95%B4%EC%9D%B8.png" width="150" height="150" /> | <img src="https://wsrv.nl/?url=https%3A%2F%2Fd1u7hs6wgkqqp8.cloudfront.net%2Fgithub-profile%2F5%EA%B8%B0_PM_%EC%96%91%EC%88%98%EB%AF%BC.jpg" width="150" height="150" /> | <img src="https://wsrv.nl/?url=https%3A%2F%2Fd1u7hs6wgkqqp8.cloudfront.net%2Fgithub-profile%2F5%EA%B8%B0_PM_%EC%9C%A0%ED%98%9C%EB%AF%BC.jpg" width="150" height="150" /> | <img src="https://github.com/pant5uf1ard.png" width="150" height="150" /> | <img src="https://wsrv.nl/?url=https%3A%2F%2Fd1u7hs6wgkqqp8.cloudfront.net%2Fgithub-profile%2F5%EA%B8%B0_PM_%EB%B0%95%EC%B0%AC%EA%B7%9C.jpg" width="150" height="150" /> |
 | :-------------------: | :-------------------: | :-------------------: | :-------------------: | :-------------------: |
-| PM @임해인 | PM @양수민 | PM @유혜민 | PM @김준성 | PM @박찬규 |
+| PM @임해인 | PM @양수민 | PM @유혜민 | PM [@김준성](https://github.com/pant5uf1ard) | PM [@박찬규](https://github.com/ppck75) |
 
 | <img src="https://wsrv.nl/?url=https%3A%2F%2Fd1u7hs6wgkqqp8.cloudfront.net%2Fgithub-profile%2F5%EA%B8%B0_PD_%EA%B9%80%EC%84%B8%EC%9D%80.jpg" width="150" height="150" /> | <img src="https://wsrv.nl/?url=https%3A%2F%2Fd1u7hs6wgkqqp8.cloudfront.net%2Fgithub-profile%2F5%EA%B8%B0_PD_%EC%9D%B4%ED%98%84%EC%9A%B0.png" width="150" height="150" /> | <img src="https://github.com/user-attachments/assets/4f3b6daa-9f3f-40ae-81b8-0bc5ba259abc" width="150" height="150" /> | <img src="https://wsrv.nl/?url=https%3A%2F%2Fd1u7hs6wgkqqp8.cloudfront.net%2Fgithub-profile%2F5%EA%B8%B0_PD_%EC%A7%84%EB%AF%BC%EC%84%9C.png" width="150" height="150" /> | <img src="https://github.com/user-attachments/assets/4f3b6daa-9f3f-40ae-81b8-0bc5ba259abc" width="150" height="150" /> |
 | :-------------------: | :-------------------: | :-------------------: | :-------------------: | :-------------------: |
@@ -106,15 +106,15 @@
 
 | <img src="https://github.com/user-attachments/assets/4f3b6daa-9f3f-40ae-81b8-0bc5ba259abc" width="150" height="150" /> | <img src="https://wsrv.nl/?url=https%3A%2F%2Fd1u7hs6wgkqqp8.cloudfront.net%2Fgithub-profile%2F5%EA%B8%B0_PD_%EC%86%A1%ED%98%9C%EC%A3%BC.png" width="150" height="150" /> | <img src="https://wsrv.nl/?url=https%3A%2F%2Fd1u7hs6wgkqqp8.cloudfront.net%2Fgithub-profile%2F5%EA%B8%B0_PD_%EC%9D%B4%EC%9C%A0%EB%B9%88.jpg" width="150" height="150" /> | <img src="https://github.com/user-attachments/assets/4f3b6daa-9f3f-40ae-81b8-0bc5ba259abc" width="150" height="150" /> | <img src="https://github.com/user-attachments/assets/4f3b6daa-9f3f-40ae-81b8-0bc5ba259abc" width="150" height="150" /> |
 | :-------------------: | :-------------------: | :-------------------: | :-------------------: | :-------------------: |
-| PD @이효정 | PD @송혜주 | PD @이유빈 | PD @김다은 | PD @서유진 |
+| PD @이효정 | PD [@송혜주](https://github.com/hyejoo2352-dot) | PD @이유빈 | PD @김다은 | PD @서유진 |
 
-| <img src="https://github.com/user-attachments/assets/4f3b6daa-9f3f-40ae-81b8-0bc5ba259abc" width="150" height="150" /> | &nbsp; | &nbsp; | &nbsp; | &nbsp; |
+| <img src="https://github.com/user-attachments/assets/4f3b6daa-9f3f-40ae-81b8-0bc5ba259abc" width="150" height="150" /> | <img src="https://github.com/bess-cater.png" width="150" height="150" /> | <img src="https://github.com/beomq.png" width="150" height="150" /> | <img src="https://github.com/KSJ27.png" width="150" height="150" /> | <img src="https://github.com/user-attachments/assets/4f3b6daa-9f3f-40ae-81b8-0bc5ba259abc" width="150" height="150" /> |
 | :-------------------: | :-------------------: | :-------------------: | :-------------------: | :-------------------: |
-| PD @연예림 | APP @리자 | APP @이범석 | APP @강석준 | APP @김경욱 |
+| PD @연예림 | APP [@리자](https://github.com/bess-cater) | APP [@이범석](https://github.com/beomq) | APP [@강석준](https://github.com/KSJ27) | APP [@김경욱](https://github.com/user-attachments/assets/91c09934-bce4-4da2-8799-8da56ac89aec) |
 
-| &nbsp; | &nbsp; |
+| <img src="https://github.com/user-attachments/assets/4f3b6daa-9f3f-40ae-81b8-0bc5ba259abc" width="150" height="150" /> | <img src="https://github.com/gywns0417.png" width="150" height="150" /> |
 | :-------------------: | :-------------------: |
-| APP @김동영 | APP @왕효준 |
+| APP [@김동영](https://github.com/user-attachments/assets/712ffcc7-8b9e-432f-a724-c6bab2f85302) | APP [@왕효준](https://github.com/gywns0417) |
 
 
 
