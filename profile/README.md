@@ -68,7 +68,7 @@
 | :-------------------: | :-------------------: | :-------------------: | :-------------------: | :-------------------: |
 | FE [@손은섭](https://github.com/Eunsseob) | FE [@송연지](https://github.com/Songyeonji) | FE [@김진영](https://github.com/rlawlsdud1) | FE [@백단아](https://github.com/100dana) | FE [@성민서](https://github.com/a1stj) |
 
-| <img src="https://github.com/kmin-jeong.png" width="150" height="150" /> | <img src="https://github.com/leeluse.png" width="150" height="150" /> | <img src="https://github.com/sudosubin.png" width="150" height="150" /> | <img src="https://github.com/Banal972.png" width="150" height="150" /> | <img src="https://github.com/Gomyenunhan.png" width="150" height="150" /> |
+| <img src="https://github.com/kmin-jeong.png" width="150" height="150" /> | <img src="https://github.com/leeluse.png" width="150" height="150" /> | <img src="https://github.com/sudosubin.png" width="150" height="150" /> | <img src="https://github.com/Banal972.png" width="150" height="150" /> | <img src="https://github.com/user-attachments/assets/4f3b6daa-9f3f-40ae-81b8-0bc5ba259abc" width="150" height="150" /> |
 | :-------------------: | :-------------------: | :-------------------: | :-------------------: | :-------------------: |
 | FE [@김민정](https://github.com/kmin-jeong) | FE [@이수연](https://github.com/leeluse) | FE [@김수빈](https://github.com/sudosubin) | FE [@김지유](https://github.com/Banal972) | FE [@고명한](https://github.com/Gomyenunhan) |
 
@@ -76,7 +76,7 @@
 | :-------------------: | :-------------------: | :-------------------: | :-------------------: | :-------------------: |
 | BE [@김수민](https://github.com/soomink210) | BE [@신승용](https://github.com/sso9594) | BE [@황채영](https://github.com/chae00-00) | BE [@고관우](https://github.com/KwanwooKo) | BE [@노민영](https://github.com/nmy6452) |
 
-| <img src="https://github.com/woojeans7.png" width="150" height="150" /> | <img src="https://github.com/Juvvon1.png" width="150" height="150" /> | <img src="https://github.com/sangcci.png" width="150" height="150" /> | <img src="https://github.com/ghdtjdwn.png" width="150" height="150" /> | <img src="https://github.com/iamdudumon.png" width="150" height="150" /> |
+| <img src="https://github.com/woojeans7.png" width="150" height="150" /> | <img src="https://github.com/user-attachments/assets/4f3b6daa-9f3f-40ae-81b8-0bc5ba259abc" width="150" height="150" /> | <img src="https://github.com/sangcci.png" width="150" height="150" /> | <img src="https://github.com/ghdtjdwn.png" width="150" height="150" /> | <img src="https://github.com/iamdudumon.png" width="150" height="150" /> |
 | :-------------------: | :-------------------: | :-------------------: | :-------------------: | :-------------------: |
 | BE [@송우진](https://github.com/woojeans7) | BE [@김준원](https://github.com/Juvvon1) | BE [@박상혁](https://github.com/sangcci) | BE [@홍성주](https://github.com/ghdtjdwn) | BE [@김두현](https://github.com/iamdudumon) |
 
@@ -108,11 +108,11 @@
 | :-------------------: | :-------------------: | :-------------------: | :-------------------: | :-------------------: |
 | PD @이효정 | PD [@송혜주](https://github.com/hyejoo2352-dot) | PD @이유빈 | PD @김다은 | PD @서유진 |
 
-| <img src="https://github.com/user-attachments/assets/4f3b6daa-9f3f-40ae-81b8-0bc5ba259abc" width="150" height="150" /> | <img src="https://github.com/bess-cater.png" width="150" height="150" /> | <img src="https://github.com/beomq.png" width="150" height="150" /> | <img src="https://github.com/KSJ27.png" width="150" height="150" /> | <img src="https://github.com/user-attachments/assets/91c09934-bce4-4da2-8799-8da56ac89aec" width="150" height="150" /> |
+| <img src="https://github.com/user-attachments/assets/4f3b6daa-9f3f-40ae-81b8-0bc5ba259abc" width="150" height="150" /> | <img src="https://github.com/bess-cater.png" width="150" height="150" /> | <img src="https://github.com/beomq.png" width="150" height="150" /> | <img src="https://github.com/KSJ27.png" width="150" height="150" /> | <img src="https://github.com/user-attachments/assets/4f3b6daa-9f3f-40ae-81b8-0bc5ba259abc" width="150" height="150" /> |
 | :-------------------: | :-------------------: | :-------------------: | :-------------------: | :-------------------: |
 | PD @연예림 | APP [@리자](https://github.com/bess-cater) | APP [@이범석](https://github.com/beomq) | APP [@강석준](https://github.com/KSJ27) | APP [@김경욱](https://github.com/user-attachments/assets/91c09934-bce4-4da2-8799-8da56ac89aec) |
 
-| <img src="https://github.com/user-attachments/assets/712ffcc7-8b9e-432f-a724-c6bab2f85302" width="150" height="150" /> | <img src="https://github.com/gywns0417.png" width="150" height="150" /> |
+| <img src="https://github.com/user-attachments/assets/4f3b6daa-9f3f-40ae-81b8-0bc5ba259abc" width="150" height="150" /> | <img src="https://github.com/gywns0417.png" width="150" height="150" /> |
 | :-------------------: | :-------------------: |
 | APP [@김동영](https://github.com/user-attachments/assets/712ffcc7-8b9e-432f-a724-c6bab2f85302) | APP [@왕효준](https://github.com/gywns0417) |
 
